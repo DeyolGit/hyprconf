@@ -42,7 +42,7 @@
 
   programs.localsend = {
     enable = true;
-    openFirewall = true; # port 53317
+    openFirewall = true;
   };
 
   # ── Locale ──────────────────────────────────────────────────────────
