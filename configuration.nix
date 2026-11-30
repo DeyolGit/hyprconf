@@ -7,7 +7,7 @@
   boot.loader.systemd-boot = {
     enable = true;
     consoleMode = "max";
-    configurationLimit = 10; # keeps /boot from filling up
+    configurationLimit = 10;
   };
   boot.loader.efi.canTouchEfiVariables = true;
   boot.kernelPackages = pkgs.linuxPackages_latest;
